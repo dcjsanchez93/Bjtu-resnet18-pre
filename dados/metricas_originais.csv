@@ -1,0 +1,2 @@
+modelo,MAE_pp,RMSE_pp,R2_medio,MAE_grupo_pp,tempo_treino_s
+resnet18_pre,4.1118064,5.407467,0.948631113022566,3.0648458,9.128310460000192
